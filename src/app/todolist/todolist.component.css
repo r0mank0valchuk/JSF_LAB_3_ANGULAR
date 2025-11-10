@@ -1,0 +1,32 @@
+
+h1 {
+  text-align: center;
+}
+
+#errorMessage,
+.form-text.text-danger {
+  color: #dc3545;
+}
+
+.action {
+  min-width: 70px;
+}
+
+#checkbox {
+  accent-color: #198754;
+  margin-left: 0;
+}
+
+.edit {
+  border: 1.5px solid rgba(25, 135, 84, 0.5);
+  box-shadow: 0 0 0 0.1rem rgba(25, 135, 84, 0.15);
+}
+
+.noedit {
+  background-color: #f8f9fa;
+}
+
+.crossed {
+  text-decoration: line-through;
+  color: #6c757d;
+}
